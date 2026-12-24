@@ -26,7 +26,7 @@ on:
 
 jobs:
   test:
-    uses: yaito3014/cpp-ci/.github/workflows/cmake-test.yml@v0.1.0
+    uses: yaito3014/cpp-ci/.github/workflows/cmake-test.yml@v0.4.2
     with:
       cxx-versions: "[20, 23, 26]"
       cmake-args: -DYK_GIF20_CI=ON
